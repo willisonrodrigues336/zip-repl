@@ -639,7 +639,7 @@ export const CHARACTERS: Record<string, Character> = {
   valdurmon: {
     id: 'valdurmon',
     name: 'Valdurmon',
-    rarity: 'ULTRA',
+    rarity: 'LEGENDARY',
     attribute: 'VC',
     element: 'LIGHT',
     baseStats: { hp: 326, mp: 352, atk: 178, def: 146, spt: 175, spd: 143, apt: 75 },

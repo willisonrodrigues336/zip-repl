@@ -23,6 +23,7 @@ interface AvatarProps {
 
 // Characters that need a bigger image scale inside the avatar circle
 const AVATAR_SCALE: Record<string, number> = {
+  omegamon: 0.7,
   salamon:  1.3,
   palmon:   0.65,
   gabumon:  0.65,
