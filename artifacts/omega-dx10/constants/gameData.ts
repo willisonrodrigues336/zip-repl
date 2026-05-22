@@ -636,6 +636,19 @@ export const CHARACTERS: Record<string, Character> = {
     baseStats: { hp: 320, mp: 335, atk: 171, def: 146, spt: 126, spd: 122, apt: 72 },
     description: 'O ápice da evolução do Agumon. Guerreiro lendário do tipo Vacina revestido por armadura Dramon Destroyer, capaz de destruir qualquer Dragonoid.',
   },
+  valdurmon: {
+    id: 'valdurmon',
+    name: 'Valdurmon',
+    rarity: 'ULTRA',
+    attribute: 'VC',
+    element: 'LIGHT',
+    baseStats: { hp: 326, mp: 352, atk: 178, def: 146, spt: 175, spd: 143, apt: 75 },
+    description: 'A forma perfeita do Silphymon. Um Digimon Mega do tipo Vacina com asas de luz divina. Combina velocidade etérea e poder espiritual para varrer os inimigos com rajadas de vento sagrado.',
+    attackName: 'Gatling Spin ○',
+    spiritName: 'Spiral Wave 💨',
+    attackElement: 'WIND' as const,
+    spiritElement: 'WIND' as const,
+  },
 };
 
 // ─── Fusion paths ─────────────────────────────────────────────────────────────
@@ -698,6 +711,7 @@ export const ALTERNATE_EVOLUTIONS: Record<string, { evolvesTo: string; requiredL
   imperialDramonFM:  { evolvesTo: 'imperialDramonPM',     requiredLevel: 60, label: 'Imperialdramon PM',       requiredSacrificeCharacter: 'omegamon' },
   exVeemon:          { evolvesTo: 'paildramon',            requiredLevel: 36, label: 'Paildramon',              requiredSacrificeCharacter: 'stingmon' },
   stingmon:          { evolvesTo: 'paildramon',            requiredLevel: 36, label: 'Paildramon',              requiredSacrificeCharacter: 'exVeemon' },
+  silphymon:         { evolvesTo: 'valdurmon',             requiredLevel: 60, label: 'Valdurmon',               requiredSacrificeCharacter: 'sindurmon' },
 };
 
 export const SACRIFICE_DROPS: Record<string, { itemId: string; chance: number }[]> = {

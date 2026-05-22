@@ -29,6 +29,7 @@ const CHARACTER_IMAGES: Record<string, any> = {
   metalGarurumon: require('../assets/images/characters/metalGarurumon.gif'),
   gulusGammamon:  require('../assets/images/characters/gulusGammamon.gif'),
   omegamon:       require('../assets/images/characters/omegamon.gif'),
+  valdurmon:      require('../assets/images/characters/valdurmon.gif'),
   guilmon:        require('../assets/images/characters/guilmon.webp'),
   growlmon:       require('../assets/images/characters/growlmon.webp'),
   megaloGrowlmon: require('../assets/images/characters/megaloGrowlmon.webp'),

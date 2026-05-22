@@ -55,4 +55,5 @@ export const DIGIMON_CHARACTER_IDS: readonly string[] = [
   'myotismon',
   'vnonMyotismon',
   'gulusGammamon',
+  'valdurmon',
 ] as const;
