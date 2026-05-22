@@ -2,32 +2,18 @@ import { Router } from "express";
 import { db, gameSavesTable, usersTable } from "@workspace/db";
 import { eq, sql } from "drizzle-orm";
 import { requireAuth } from "../middlewares/requireAuth.js";
+import { DIGIMON_CHARACTER_IDS } from "@workspace/game-constants";
 
 const router = Router();
 
 const DEDE_USER_ID = 3;
-
-const CODEX_ORDER = [
-  'agumon','agumonSaver','geoGreymon','rizeGreymon','shineGreymon','shineGreymonBurstMode',
-  'veemon','exVeemon','paildramon','imperialDramonFM','imperialDramonRM','imperialDramonPM',
-  'greymon','metalGreymon','warGreymon',
-  'gabumon','garurumon','wereGarurumon','metalGarurumon','omegamon',
-  'guilmon','growlmon','megaloGrowlmon','gallantmon','gallantmonCrimsonMode',
-  'lucemon','lucemonChaosMode',
-  'patamon','angemon','magnaAngemon','goldramon','seraphimon',
-  'pyomon','birdramon','garudamon','phoenixmon',
-  'salamon','tailmon','angewomon','magnadramon','ophanimon',
-  'palmon','togemon','lillymon','rosemon','rosemonBurstMode',
-  'demiDevimon','devimon','myotismon','vnonMyotismon',
-  'gulusGammamon',
-];
 
 type OwnedEntry = { ownedId: string; characterId: string; level: number; exp: number };
 
 function injectDedeDigimon(saveData: Record<string, unknown>): Record<string, unknown> {
   const existing = (saveData.collection ?? []) as OwnedEntry[];
   const ownedCharIds = new Set(existing.map((c) => c.characterId));
-  const missing = CODEX_ORDER.filter((id) => !ownedCharIds.has(id));
+  const missing = DIGIMON_CHARACTER_IDS.filter((id) => !ownedCharIds.has(id));
   if (missing.length === 0) return saveData;
   const injected: OwnedEntry[] = missing.map((charId) => ({
     ownedId: `admin_${charId}`,
