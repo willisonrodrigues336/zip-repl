@@ -7,8 +7,7 @@ export interface SpriteSheetConfig {
 }
 
 export const CHARACTER_SPRITE_SHEETS: Record<string, SpriteSheetConfig> = {
-  palmon:   { source: require('../assets/images/characters/palmon_sprite.png'), totalWidth: 194, frameHeight: 73,  frameCount: 3, fps: 4 },
-  omegamon: { source: require('../assets/images/characters/omegamon_sprite.png'), totalWidth: 383, frameHeight: 174, frameCount: 3, fps: 4 },
+  palmon: { source: require('../assets/images/characters/palmon_sprite.png'), totalWidth: 194, frameHeight: 73, frameCount: 3, fps: 4 },
 };
 
 const CHARACTER_IMAGES: Record<string, any> = {
@@ -29,6 +28,7 @@ const CHARACTER_IMAGES: Record<string, any> = {
   wereGarurumon:  require('../assets/images/characters/wereGarurumon.gif'),
   metalGarurumon: require('../assets/images/characters/metalGarurumon.gif'),
   gulusGammamon:  require('../assets/images/characters/gulusGammamon.gif'),
+  omegamon:       require('../assets/images/characters/omegamon.gif'),
   guilmon:        require('../assets/images/characters/guilmon.webp'),
   growlmon:       require('../assets/images/characters/growlmon.webp'),
   megaloGrowlmon: require('../assets/images/characters/megaloGrowlmon.webp'),
